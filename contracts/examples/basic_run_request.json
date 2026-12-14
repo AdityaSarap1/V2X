@@ -1,0 +1,10 @@
+{
+  "scenario": {
+    "name": "Two vehicle smoke test",
+    "durationSeconds": 30,
+    "vehicleCount": 2,
+    "communicationRangeMeters": 300,
+    "messageIntervalMilliseconds": 1000,
+    "randomSeed": 42
+  }
+}

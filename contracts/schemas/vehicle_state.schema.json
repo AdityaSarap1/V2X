@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://v2x-platform.local/contracts/vehicle_state.schema.json",
+  "title": "Vehicle state sample",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["vehicleId", "timeSeconds", "xMeters", "yMeters", "speedMetersPerSecond"],
+  "properties": {
+    "vehicleId": { "type": "string", "minLength": 1 },
+    "timeSeconds": { "type": "number", "minimum": 0 },
+    "xMeters": { "type": "number" },
+    "yMeters": { "type": "number" },
+    "speedMetersPerSecond": { "type": "number", "minimum": 0 },
+    "headingDegrees": { "type": "number", "minimum": 0, "exclusiveMaximum": 360 }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://v2x-platform.local/contracts/run_metrics.schema.json",
+  "title": "Run metrics",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["vehiclesSimulated", "transmissions", "successfulReceptions", "deliveryRate", "averageLatencyMilliseconds"],
+  "properties": {
+    "vehiclesSimulated": { "type": "integer", "minimum": 0 },
+    "transmissions": { "type": "integer", "minimum": 0 },
+    "successfulReceptions": { "type": "integer", "minimum": 0 },
+    "deliveryRate": { "type": "number", "minimum": 0, "maximum": 1 },
+    "averageLatencyMilliseconds": { "type": ["number", "null"], "minimum": 0 },
+    "worker": { "type": "string", "enum": ["fake", "sumo_ns3"] }
+  }
+}

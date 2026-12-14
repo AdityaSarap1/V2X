@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://v2x-platform.local/contracts/run_request.schema.json",
+  "title": "Create run request",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["scenario"],
+  "properties": {
+    "scenario": { "$ref": "scenario.schema.json" }
+  }
+}

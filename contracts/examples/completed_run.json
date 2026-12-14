@@ -1,0 +1,22 @@
+{
+  "runId": "8a1f3f5c-2177-4d3e-9d06-4c1ac257f019",
+  "status": "completed",
+  "createdAt": "2026-12-14T10:00:00Z",
+  "updatedAt": "2026-12-14T10:00:02Z",
+  "scenario": {
+    "name": "Two vehicle smoke test",
+    "durationSeconds": 30,
+    "vehicleCount": 2,
+    "communicationRangeMeters": 300,
+    "messageIntervalMilliseconds": 1000,
+    "randomSeed": 42
+  },
+  "metrics": {
+    "vehiclesSimulated": 2,
+    "transmissions": 60,
+    "successfulReceptions": 54,
+    "deliveryRate": 0.9,
+    "averageLatencyMilliseconds": 18.5,
+    "worker": "fake"
+  }
+}

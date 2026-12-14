@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://v2x-platform.local/contracts/run_summary.schema.json",
+  "title": "Run summary",
+  "description": "Run status and aggregate output. Metrics are present only after successful completion.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["runId", "status", "createdAt", "updatedAt"],
+  "properties": {
+    "runId": { "type": "string", "format": "uuid" },
+    "status": { "type": "string", "enum": ["queued", "running", "completed", "failed", "cancelled"] },
+    "createdAt": { "type": "string", "format": "date-time" },
+    "updatedAt": { "type": "string", "format": "date-time" },
+    "scenario": { "$ref": "scenario.schema.json" },
+    "metrics": { "$ref": "run_metrics.schema.json" },
+    "error": { "$ref": "run_error.schema.json" }
+  },
+  "allOf": [
+    { "if": { "properties": { "status": { "const": "completed" } }, "required": ["status"] }, "then": { "required": ["metrics"], "not": { "required": ["error"] } } },
+    { "if": { "properties": { "status": { "const": "failed" } }, "required": ["status"] }, "then": { "required": ["error"], "not": { "required": ["metrics"] } } }
+  ]
+}

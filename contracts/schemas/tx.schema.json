@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://v2x-platform.local/contracts/tx.schema.json",
+  "title": "Transmission event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["messageId", "senderVehicleId", "timeSeconds", "messageType"],
+  "properties": {
+    "messageId": { "type": "string", "minLength": 1 },
+    "senderVehicleId": { "type": "string", "minLength": 1 },
+    "timeSeconds": { "type": "number", "minimum": 0 },
+    "messageType": { "type": "string", "enum": ["basic_safety"] },
+    "payloadBytes": { "type": "integer", "minimum": 1, "maximum": 65535 }
+  }
+}
