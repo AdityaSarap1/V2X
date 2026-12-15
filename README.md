@@ -1,6 +1,7 @@
 # V2X Platform
 
-A college project for running simple V2X scenarios and viewing their results. SUMO and ns-3 are developed by teammates; this repository contains the API, orchestration, worker integration, and shared data contracts.
+A project for running simple V2X scenarios and viewing their results. react for frontend, fastAPI for backend, ns-3 and sumo for simulation
+this repository contains the API, orchestration, worker integration, and shared data contracts.
 
 ## Architecture
 
@@ -40,4 +41,4 @@ Run statuses are `queued`, `running`, `completed`, `failed`, and `cancelled`. Su
 
 ## Development status
 
-This repository currently contains the shared contracts and initial project scaffolding. The API and worker implementations are still to be built.
+under development - initial stages
